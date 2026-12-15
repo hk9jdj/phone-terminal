@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="format-detection" content="telephone=no">
 <title>Terminal Agent — Privacy Policy</title>
-<meta name="description" content="Privacy Policy for TERMINAL AGENT, an Android terminal app. No ads, no analytics, no trackers, no servers of ours: your data stays on your device, and optional AI, voice and search requests go straight from your phone to the service you use.">
+<meta name="description" content="Privacy Policy for TERMINAL AGENT, an Android terminal app. No ads or analytics. Learn how sign-in, optional AI, voice input, web search and response reports use data.">
 
 <!-- Font: JetBrains Mono — SIL Open Font License 1.1 (open source, free for commercial use) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -309,16 +309,16 @@ strong { color: #fff; font-weight: 700; }
       <p class="hero__meta">
         <span>doc: <b>PRIVACY_POLICY</b></span>
         <span>platform: <b>Android</b></span>
-        <span>last_updated: <b><time datetime="2026-11-17">2026-11-17</time></b></span>
+        <span>last_updated: <b><time datetime="2026-12-12">2026-12-12</time></b></span>
       </p>
 
       <div class="tldr" role="note" aria-label="Summary">
         <span class="tldr__tag">TL;DR</span>
         <p>
-          <strong>We never receive your data.</strong>
-          We run no servers, there are no accounts, no ads, no analytics and no trackers, and nothing is ever sold.
-          Your commands, notes and settings stay <strong>on your device</strong>.
-          The optional AI, voice and web-search features send what you ask <strong>directly from your phone</strong> to the service you use (for example your own AI provider), never to us.
+          You sign in with your email or Google account; that account is kept by Google Firebase and you can delete it in the app.
+          Your commands, notes and settings stay on your device. Optional chat, voice and search use the services described below.
+          If you confirm an AI response report, the selected response goes to the developer for review.
+          The app has no advertising or analytics.
         </p>
       </div>
     </header>
@@ -327,6 +327,7 @@ strong { color: #fff; font-weight: 700; }
     <nav class="block" aria-labelledby="toc-title">
       <h2 class="h2" id="toc-title">Contents</h2>
       <ul class="toc term-list">
+        <li><a href="#account">Account and Sign-in</a></li>
         <li><a href="#data">Data on Your Device</a></li>
         <li><a href="#ai">AI Features (optional)</a></li>
         <li><a href="#voice">Voice Input</a></li>
@@ -341,31 +342,42 @@ strong { color: #fff; font-weight: 700; }
       </ul>
     </nav>
 
+    <!-- ACCOUNT -->
+    <section class="block" id="account" aria-labelledby="account-title">
+      <h2 class="h2" id="account-title">Account and Sign-in</h2>
+      <p>You need a Terminal Agent account to use the app. Accounts are handled by Google Firebase Authentication.</p>
+      <ul class="term-list">
+        <li><strong>Sign in with Email.</strong> Your email address and password go to Firebase to create and check your account. The password is never stored by the app or seen by the developer; Firebase keeps only a protected (hashed) form of it.</li>
+        <li><strong>Continue with Google.</strong> Google shows its own account picker. If you continue, Firebase receives your Google account's email address, name and account ID.</li>
+        <li>Firebase also records when the account was created and last used, and your IP address and device type (user agent), to keep accounts secure and prevent abuse. The account is used only to let you into the app. It is not used for advertising and is not sold.</li>
+        <li><strong>Delete your account</strong> at any time: <code>ACCOUNT</code> on the dashboard, then <code>DELETE ACCOUNT</code>. This removes your account from Firebase and the OpenAI key saved on that phone. Notes, commands and settings on your phone are not affected; uninstall the app to remove them too. <strong>Without the app</strong>, write to the address under <a href="#contact">Contact</a> from the email you sign in with, and we delete the account within 30 days.</li>
+        <li><strong>How long it is kept.</strong> Your account is kept until you delete it. After that, Firebase removes it from its live and backup systems within 180 days. Firebase keeps logged IP addresses for a few weeks. Firebase Authentication processes this data in the United States.</li>
+        <li><code>SIGN OUT</code> in the same place signs you out on this phone, closes the floating terminal and clears the recent command log. If a different account then signs in on the same phone, the OpenAI key saved by the previous one is removed.</li>
+      </ul>
+    </section>
+
     <!-- DATA -->
     <section class="block" id="data" aria-labelledby="data-title">
       <h2 class="h2" id="data-title">Data on Your Device</h2>
-      <p>TERMINAL AGENT (formerly PHONE TERMINAL) is a terminal-style productivity app. We do not operate any server that receives data from the app, and there are no user accounts.</p>
+      <p>TERMINAL AGENT (formerly PHONE TERMINAL) is a terminal-style productivity app. Apart from your sign-in account (above), your data stays on your phone. The reporting service, when available, receives reports the user confirms.</p>
       <ul class="term-list">
-        <li>We collect no personal information (name, email, phone number, contacts, location, device identifiers, etc.).</li>
-        <li>Custom commands, notes, settings, the terminal history, websites the AI builds for you and the downloaded on-device AI model are stored <strong>only</strong> in the app's private storage, which Android keeps unreadable by other apps.</li>
-        <li>Android cloud backup and device-to-device transfer of the app's data are disabled. Uninstalling the app permanently removes all of it.</li>
+        <li>Chat history stays in memory for the session. New chat clears the local conversation.</li>
+        <li>Custom commands, notes, settings, and the terminal history are stored <strong>only</strong> in the app's private storage, which Android keeps unreadable by other apps.</li>
+        <li>Android cloud backup and device-to-device transfer of the app's data are disabled. Uninstalling clears local app data. Requests retained by an external provider or previously submitted reports may still be held by their recipients.</li>
         <li>Some commands read information <strong>on your device only</strong>, to show it to you: Android version, device model, uptime, battery, free memory and storage, screen and processor (<code>&gt; sys</code>, <code>&gt; neofetch</code>, <code>&gt; uptime</code>) and your local network address (<code>&gt; ip</code>).</li>
         <li>To open and connect your apps, the app reads the list of apps that have a launcher icon (names and icons), on your device only (<code>CONNECT APPS</code>, <code>CREATE COMMAND</code>, <code>&gt; open &lt;app&gt;</code>).</li>
-        <li><strong>Clipboard.</strong> Read only when you tap <code>PASTE</code> in the ASCII art screen; written only when you ask (copying the art prompt, <code>&gt; pass</code>, or a clipboard command you made).</li>
+        <li><strong>Clipboard.</strong> Read only when you tap <code>PASTE</code> in the ASCII art screen or run <code>&gt; clip</code> (text marked as a password is not shown); written only when you ask (copying the art prompt, <code>&gt; copy</code>, <code>&gt; pass</code>, or a clipboard command you made).</li>
       </ul>
     </section>
 
     <!-- AI -->
     <section class="block" id="ai" aria-labelledby="ai-title">
       <h2 class="h2" id="ai-title">AI Features (optional)</h2>
-      <p>The AI is <strong>off</strong> until you turn it on in <code>CONNECT AI</code>. You choose one of two brains:</p>
+      <p>AI Chat is optional and requires an explicit connection. Available features depend on the build.</p>
       <ul class="term-list">
-        <li><strong>On-device model.</strong> Runs entirely on your phone; what you type is not sent anywhere. The model file (about 290 MB) is downloaded once, when you ask for it, from the app's public release page on GitHub. Like any download, GitHub sees your IP address for that request.</li>
-        <li><strong>Your own API key</strong> (for example Anthropic Claude, Google Gemini, OpenAI, OpenRouter or another compatible service you enter). The app then sends, <strong>directly from your phone to that provider</strong>: the text you type or say to the AI, the app's instructions (which include the names of your own custom commands and the start of what each one does), the results of phone commands the AI runs for you (for example battery and memory info or your notes list), and, only when you use them, the photos or documents you attach with <code>attach</code> and the file names, sizes and text of files in folders you shared with <code>folders add</code>. The provider's own privacy policy and terms apply to that data, and the provider bills you directly. We never see your key or your requests.</li>
-        <li>Your API key is stored on your phone, encrypted with a key kept in the Android Keystore. You can remove it at any time in <code>CONNECT AI</code>.</li>
-        <li><strong>Finding your key's provider.</strong> Most keys show their provider in their first letters, and nothing is sent. If yours does not, the app asks Google Gemini, OpenAI, Anthropic and OpenRouter one by one, with a free "list models" request, which of them accepts the key, and stops at the first that does. Only the key is sent in those requests, never your text.</li>
-        <li><strong>Folders.</strong> The AI agent can see only the folders you pick yourself with Android's folder picker. It never changes, moves or deletes a file unless you answer <code>y</code> to its question first. <code>folders clear</code> removes all access.</li>
-        <li><strong>Websites the AI builds</strong> are saved in the app's private storage. When you open one, the page may load fonts or scripts from public web libraries it links to (for example Google Fonts or cdnjs).</li>
+        <li><strong>OpenAI.</strong> If you connect your own OpenAI API key, the app sends the key only to OpenAI to list models, check prompts and replies for unsafe content, and generate replies. When you tap <code>Send</code> in AI Chat, the app sends your message and recent conversation context. While the terminal's brain is set to your key (<code>MY API KEY</code>, the setting right after you connect), anything you type or say in the terminal, the home widget or the floating terminal that is not a command is also sent to OpenAI. The list of the app's commands and the names of your own commands go with it, but not what your commands contain. Set the brain to <code>OFF</code> to stop this. OpenAI's privacy terms apply, and OpenAI may charge your account for usage.</li>
+        <li><strong>Key storage.</strong> The key is encrypted using Android Keystore, stays on the device at rest, and can be removed under <code>CONNECT AI</code>.</li>
+        <li><strong>Reports.</strong> If reporting is available and you confirm a report, only the selected AI reply goes to the developer for review. Use the privacy contact below for questions about reports or deletion.</li>
       </ul>
     </section>
 
@@ -373,9 +385,9 @@ strong { color: #fff; font-weight: 700; }
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 class="h2" id="voice-title">Voice Input</h2>
       <ul class="term-list">
-        <li>The microphone is used <strong>only while you tap the mic button</strong> and speak; it stops by itself when you finish. Android shows its microphone indicator while it is on.</li>
+        <li>The microphone is used <strong>only after you tap the mic button</strong>, and stops by itself when you finish speaking. The app explains this and asks you before the first use. Android shows its microphone indicator while it is on.</li>
         <li>Your speech is turned into text by your phone's own speech recognition service (for example the Google app). That service may process the audio on the device or on its maker's servers, under its own privacy policy.</li>
-        <li>The app itself never records, saves or sends audio. It only receives the recognised text, which is then handled exactly like text you typed.</li>
+        <li>The app receives the transcript. In AI Chat the transcript is editable, and goes to OpenAI only after you tap Send. In the terminal it runs as a command; text that is not a command goes to OpenAI only if you connected your key (see AI Features).</li>
       </ul>
     </section>
 
@@ -383,7 +395,8 @@ strong { color: #fff; font-weight: 700; }
     <section class="block" id="search" aria-labelledby="search-title">
       <h2 class="h2" id="search-title">Web Search</h2>
       <ul class="term-list">
-        <li>When you run <code>&gt; search &lt;words&gt;</code>, the words you typed are sent to a search service: with your own AI key, to that AI provider's web search (for example Google Search through Gemini, or Anthropic's web search); without a key, to the free DuckDuckGo Instant Answer API and Wikipedia.</li>
+        <li>When you run <code>&gt; search &lt;words&gt;</code>, the words you typed are sent to a search service: DuckDuckGo Instant Answer API and Wikipedia.</li>
+        <li><code>&gt; weather</code>, <code>&gt; define</code> and <code>&gt; trans</code> open your browser on DuckDuckGo or Google Translate with the words you typed.</li>
         <li>No personal data is added to the search. These services see your IP address, as with any web request.</li>
         <li><code>&gt; go 1</code> or <code>&gt; go web</code> opens a result in your browser, where the browser's and website's own policies apply.</li>
       </ul>
@@ -403,63 +416,69 @@ strong { color: #fff; font-weight: 700; }
     <!-- PERMISSIONS -->
     <section class="block" id="permissions" aria-labelledby="perm-title">
       <h2 class="h2" id="perm-title">Permissions</h2>
-      <p class="muted">TERMINAL AGENT requests only the permissions below. Each is used only for the feature described.</p>
+      <p class="muted">These are the permissions TERMINAL AGENT uses, each only for the feature described. The Google sign-in libraries also add minor ones that Android never asks about (network state, biometric support and Google services settings); the app itself does not use your fingerprint or face.</p>
 
       <div class="perms">
         <article class="perm">
-          <span class="perm__idx">[1/8]</span>
+          <span class="perm__idx">[1/9]</span>
           <h3 class="perm__name"><code>SYSTEM_ALERT_WINDOW</code></h3>
           <span class="perm__label">Display over other apps</span>
-          <p>Draws the Floating Terminal HUD, the screen dimmer and the FPS counter on top of the screen.</p>
+          <p>Draws the Floating Terminal HUD on the Android home screen. The screen dimmer and FPS counter are separate controls.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[2/8]</span>
+          <span class="perm__idx">[2/9]</span>
           <h3 class="perm__name"><code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_SPECIAL_USE</code></h3>
           <span class="perm__label">Keep the HUD running</span>
-          <p>Keeps the Floating Terminal HUD alive while you use other apps, with an ongoing notification that has a <code>CLOSE HUD</code> button. It runs only after you start the HUD yourself.</p>
+          <p>Keeps the Floating Terminal HUD available when you return to the home screen, with an ongoing notification that has a <code>CLOSE HUD</code> button. It runs only after you start the HUD yourself.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[3/8]</span>
+          <span class="perm__idx">[3/9]</span>
           <h3 class="perm__name"><code>POST_NOTIFICATIONS</code></h3>
           <span class="perm__label">Show notifications</span>
           <p>Shows the HUD's ongoing notification (Android 13 and later). You can deny it and the app still works.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[4/8]</span>
+          <span class="perm__idx">[4/9]</span>
           <h3 class="perm__name"><code>INTERNET</code></h3>
           <span class="perm__label">Network access</span>
-          <p>Used only for features you start: <code>&gt; ping</code>, the AI with your own key, downloading the on-device model, <code>&gt; search</code>, and checking Google Play for app updates. No data about you is added.</p>
+          <p>Used for signing in, <code>&gt; ping</code>, optional AI features and response reports, <code>&gt; search</code>, and checking Google Play for app updates.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[5/8]</span>
+          <span class="perm__idx">[5/9]</span>
           <h3 class="perm__name"><code>RECORD_AUDIO</code></h3>
           <span class="perm__label">Microphone</span>
-          <p>Asked the first time you tap the mic button, so you can speak commands (see Voice Input). The app never records or stores audio.</p>
+          <p>Asked the first time you tap the mic button, so you can speak commands or dictate a chat message (see Voice Input). The app never records or stores audio.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[6/8]</span>
+          <span class="perm__idx">[6/9]</span>
           <h3 class="perm__name"><code>SET_ALARM</code></h3>
           <span class="perm__label">Set alarms &amp; timers</span>
           <p>Lets <code>&gt; timer</code> start a countdown in your Clock app.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[7/8]</span>
+          <span class="perm__idx">[7/9]</span>
           <h3 class="perm__name"><code>VIBRATE</code></h3>
           <span class="perm__label">Vibration</span>
           <p>A short tick at the start and end of <code>&gt; matrix</code>.</p>
         </article>
 
         <article class="perm">
-          <span class="perm__idx">[8/8]</span>
+          <span class="perm__idx">[8/9]</span>
           <h3 class="perm__name">Files you pick</h3>
           <span class="perm__label">No storage permission</span>
-          <p>The app has no permission to read your storage. It sees only the single files or folders you choose yourself in Android's picker (<code>attach</code>, <code>scan</code>, <code>folders add</code>).</p>
+          <p>The app has no permission to read your storage. It sees only the single file you choose yourself in Android's picker (<code>scan</code>).</p>
+        </article>
+        <article class="perm">
+          <span class="perm__idx">[9/9]</span>
+          <h3 class="perm__name"><code>PACKAGE_USAGE_STATS</code></h3>
+          <span class="perm__label">Usage Access</span>
+          <p>Optional. Checks which app is in front while the floating terminal is on, so it shows on the home screen and hides over other apps. App usage events are read on the device and are not saved, sent or shared. The home widget works without it.</p>
         </article>
       </div>
     </section>
@@ -469,7 +488,7 @@ strong { color: #fff; font-weight: 700; }
       <h2 class="h2" id="tp-title">Services the App Talks To</h2>
       <ul class="term-list">
         <li><strong>Zero ads, zero analytics, zero trackers.</strong> No advertising, analytics, crash-reporting or tracking SDKs, and no data shared with advertisers or data brokers.</li>
-        <li>The app contacts other services <strong>only</strong> for features you use, directly from your phone: the AI provider of your own key, GitHub (on-device model download), DuckDuckGo and Wikipedia (free search), Google's public DNS server 8.8.8.8 or the address you type (<code>&gt; ping</code>), Google Play (purchase and update check), and your phone's speech service (voice input). Each one's own privacy policy applies.</li>
+        <li>The app contacts other services <strong>only</strong> for features you use, directly from your phone: Google Firebase Authentication and Google sign-in (your account), OpenAI for optional AI features and the developer's service for confirmed reports, DuckDuckGo and Wikipedia (free search), Google's public DNS server 8.8.8.8 or the address you type (<code>&gt; ping</code>), Google Play (purchase and update check), and your phone's speech service (voice input). Each one's own privacy policy applies.</li>
         <li>Shortcut commands you run yourself (for example <code>&gt; wa</code>, opening a link, or sending a note to an app you connected) open that app or your browser with only the text you typed.</li>
         <li><strong>Purchases.</strong> Handled by Google Play under Google's privacy policy. We never see your payment details; we use Google Play's standard order records only for refunds and support.</li>
         <li><strong>This web page.</strong> In a browser it loads the JetBrains Mono font from Google Fonts. The copy inside the app loads nothing from the internet.</li>
@@ -479,13 +498,13 @@ strong { color: #fff; font-weight: 700; }
     <!-- SECURITY -->
     <section class="block" id="security" aria-labelledby="sec-title">
       <h2 class="h2" id="sec-title">Security</h2>
-      <p>Your data is protected by Android's app sandbox, and your AI key is encrypted with the Android Keystore. All network requests use HTTPS. If the app detects that it was modified or tampered with, it deletes the saved AI key and refuses AI calls. We recommend keeping your phone locked and up to date.</p>
+      <p>Your data is protected by Android's app sandbox, and your AI key is encrypted with the Android Keystore. Sign-in, AI requests and response reports use HTTPS. If the app detects that it was modified or tampered with, it deletes the saved AI key and refuses AI calls. We recommend keeping your phone locked and up to date.</p>
     </section>
 
     <!-- CHILDREN -->
     <section class="block" id="children" aria-labelledby="kids-title">
       <h2 class="h2" id="kids-title">Children's Privacy</h2>
-      <p>The app is not directed at children. We collect no personal data from anyone, including children.</p>
+      <p>The app is not directed at children under 13, and we do not knowingly collect their data. If you believe a child created an account, write to us and we will delete it.</p>
     </section>
 
     <!-- CHANGES -->
