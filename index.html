@@ -10,7 +10,7 @@
   - require-trusted-types    : blocks DOM-XSS sinks (innerHTML, etc.)
   NOTE: if you edit the inline style or script blocks, re-run `node update-csp.mjs` to refresh the hashes.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-l1w7vUWu1QddyJ1hQR7Ta4KFjSK26HmPXuxlnFHicS4='; style-src 'sha256-fI/y0SYKbtsbTOOof0AWUd0LPc/9ZoZ4bpN1ebuHUwo=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XnW1CSC38RFntNo95y05tvYeXs48K1vzD6Q4E0Cqu0o='; style-src 'sha256-2pE8erlq9SdJ9B5c2T1NfGcUemynX7dp7CylEQ17Ppc=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
@@ -30,15 +30,15 @@
    ========================================================= */
 :root {
   --bg: #000000;
-  --glass: rgba(20, 20, 20, 0.75);
-  --glass-fallback: rgba(20, 20, 20, 0.95);
+  --glass: rgba(15, 23, 42, 0.75);
+  --glass-fallback: rgba(15, 23, 42, 0.95);
   --line: rgba(255, 255, 255, 0.1);
   --line-strong: rgba(255, 255, 255, 0.18);
   --text: #ededed;
   --muted: #9a9a9a;
-  --accent: #ffb300;
-  --accent-soft: rgba(255, 179, 0, 0.35);
-  --accent-glow: 0 0 10px rgba(255, 179, 0, 0.45);
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.35);
+  --accent-glow: 0 0 10px rgba(56, 189, 248, 0.45);
 
   --mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
 
@@ -211,7 +211,7 @@ strong { color: #fff; font-weight: 700; }
   border: 1px solid var(--accent-soft);
   border-radius: 10px;
   background: rgba(0, 0, 0, 0.45);
-  box-shadow: inset 0 0 24px rgba(255, 179, 0, 0.04);
+  box-shadow: inset 0 0 24px rgba(56, 189, 248, 0.04);
 }
 .tldr__tag {
   align-self: flex-start;
@@ -542,7 +542,7 @@ strong { color: #fff; font-weight: 700; }
     cell: 18,                                    // grid cell size (CSS px)
     glyphs: '--__==::..01>/|+',                  // character pool
     density: 0.55,                               // share of non-empty cells
-    greys: ['#333333', '#3b3b3b', '#444444', '#4c4c4c', '#555555'],
+    greys: ['#1e3a5f', '#21436b', '#244c78', '#275684', '#2a5f91'],
     speed: [10, 42],                             // px/s range per row
     pulse: { max: 22, spawnPerSec: 9, life: [700, 1800], length: [1, 5] },
     mutationsPerSec: 40,                         // random glyph changes per second
@@ -644,7 +644,7 @@ strong { color: #fff; font-weight: 700; }
         ctx.globalAlpha = alpha;
         ctx.fillStyle = '#000000';
         ctx.fillRect(x, row.y, cell, cell);
-        ctx.fillStyle = '#FFFFFF';
+        ctx.fillStyle = '#7DD3FC';
         ctx.shadowBlur = 8 * alpha;
         ctx.fillText(g, x + cell / 2, row.y + cell / 2);
         ctx.shadowBlur = 0;
@@ -691,7 +691,7 @@ strong { color: #fff; font-weight: 700; }
     ctx.font = FONT;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.shadowColor = 'rgba(255, 255, 255, 0.85)';
+    ctx.shadowColor = 'rgba(56, 189, 248, 0.85)';
     for (const p of state.pulses) drawPulse(p);
   }
 
