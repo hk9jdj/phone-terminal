@@ -373,7 +373,7 @@ strong { color: #fff; font-weight: 700; }
         <li><strong>OpenAI.</strong> If you connect your own OpenAI API key, the app sends the key only to OpenAI to list models, check prompts and replies for unsafe content, and generate replies. When you tap <code>Send</code> in AI Chat, the app sends your message and recent conversation context. While the terminal's brain is set to your key (<code>MY API KEY</code>, the setting right after you connect), anything you type or say in the terminal, the home widget or the floating terminal that is not a command is also sent to OpenAI. The list of the app's commands and the names of your own commands go with it, but not what your commands contain. Set the brain to <code>OFF</code> to stop this. OpenAI's privacy terms apply, and OpenAI may charge your account for usage.</li>
         <li><strong>Web Agent.</strong> <code>&gt; web</code> opens websites inside the app. When you send a question there (after agreeing once), your question and the open page's address, title, visible text and the names of its buttons and links are sent to OpenAI with your key, so the AI can tell you what to tap and ring it on the page. What you type into the page's fields, such as passwords, is never read or sent. The AI taps or types something only when you press <code>TAP IT FOR ME</code> or <code>TYPE</code>, and it never types into password or payment fields. Websites you open there see your visit as in any browser, under their own policies; their cookies stay in the app's private storage and are deleted with the app.</li>
         <li><strong>Key storage.</strong> The key is encrypted using Android Keystore, stays on the device at rest, and can be removed under <code>CONNECT AI</code>.</li>
-        <li><strong>Reports.</strong> If reporting is available and you confirm a report, only the selected AI reply goes to the developer for review. Use the privacy contact below for questions about reports or deletion.</li>
+        <li><strong>Reports.</strong> If reporting is available and you confirm a report, only the selected AI reply goes to the developer for review. Reports are collected with a Google Form owned by the developer, so Google stores them for the developer; no name, email or device ID is attached. Use the privacy contact below for questions about reports or deletion.</li>
       </ul>
     </section>
 
@@ -440,7 +440,7 @@ strong { color: #fff; font-weight: 700; }
           <span class="perm__idx">[4/9]</span>
           <h3 class="perm__name"><code>INTERNET</code></h3>
           <span class="perm__label">Network access</span>
-          <p>Used for signing in, <code>&gt; ping</code>, optional AI features and response reports, <code>&gt; search</code>, and checking Google Play for app updates.</p>
+          <p>Used for <code>&gt; ping</code>, optional AI features and response reports, <code>&gt; search</code>, and checking Google Play for app updates.</p>
         </article>
 
         <article class="perm">
@@ -484,7 +484,7 @@ strong { color: #fff; font-weight: 700; }
       <h2 class="h2" id="tp-title">Services the App Talks To</h2>
       <ul class="term-list">
         <li><strong>Zero ads, zero analytics, zero trackers.</strong> No advertising, analytics, crash-reporting or tracking SDKs, and no data shared with advertisers or data brokers.</li>
-        <li>The app contacts other services <strong>only</strong> for features you use, directly from your phone: OpenAI for optional AI features and the developer's service for confirmed reports, DuckDuckGo and Wikipedia (free search), Google's public DNS server 8.8.8.8 or the address you type (<code>&gt; ping</code>), Google Play (purchase and update check), and your phone's speech service (voice input). Each one's own privacy policy applies.</li>
+        <li>The app contacts other services <strong>only</strong> for features you use, directly from your phone: OpenAI for optional AI features and Google Forms for confirmed reports (stored for the developer), DuckDuckGo and Wikipedia (free search), Google's public DNS server 8.8.8.8 or the address you type (<code>&gt; ping</code>), Google Play (purchase and update check), and your phone's speech service (voice input). Each one's own privacy policy applies.</li>
         <li>Shortcut commands you run yourself (for example <code>&gt; wa</code>, opening a link, or sending a note to an app you connected) open that app or your browser with only the text you typed.</li>
         <li><strong>Purchases.</strong> Handled by Google Play under Google's privacy policy. We never see your payment details; we use Google Play's standard order records only for refunds and support.</li>
         <li><strong>This web page.</strong> In a browser it loads the JetBrains Mono font from Google Fonts. The copy inside the app loads nothing from the internet.</li>
